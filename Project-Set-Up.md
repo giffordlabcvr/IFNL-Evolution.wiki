@@ -98,15 +98,7 @@ The IFNL pseudogene sequences (IFNL-PSI) are not available in GenBank and are pr
 Sequence-Associated Metadata
 ----------------------------
 
-Sequences in the IFNL-GLUE project are linked to detailed tabular data, providing rich contextual information. Below is an example header row and a single data row from the data file for the `ncbi-refseqs` source (clade master references):
-
-| id | gene_name | gene_clade | gene_id | species | reference_id | Vertebrate_class | Superorder | Species_order | Family | Genus | protein_accession | ref |
-| NM_001171763 | IFNL-Anura-1 | 1 | Anura | Xenopus tropicalis | REF_IFNL_Anura_1 | Amphibia | Batrachia | Anura | Pipidae | Xenopus |\
- |\
- |
-
-### Tabular Data Files
-
+Sequences in the IFNL-GLUE project are linked to detailed tabular data, providing rich contextual information.
 The tabular data files, which link sequences to metadata, are organized into two folders:
 
 #### refseq-core
