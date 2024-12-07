@@ -252,9 +252,85 @@ The IFNL-GLUE project includes a comprehensive set of genome feature definitions
 
 -   `INFORMATIONAL`: Marks the feature as informational.
 
+Reference Sequences
+-------------------
+
+The IFNL-GLUE project includes a set of reference sequences that are annotated with feature locations to facilitate comparative analysis. These sequences represent major clades and key taxonomic groups. Below is the list of reference sequences:
+
+### Mammalia
+
+-   **REF_IFNL_Mammal_b_MASTER** (NCBI RefSeq: NM_001346937): Human IFNL3.
+
+-   **REF_IFNL_Mammal_a** (NCBI RefSeq: NM_001276254): Human IFNL1.
+
+### Sauria
+
+-   **REF_IFNL_Crocodylia_1** (NCBI RefSeq: XM_014607441): Alligator mississippiensis.
+
+-   **REF_IFNL_Crocodylia_2** (NCBI RefSeq: XM_025202241): Alligator sinensis.
+
+-   **REF_IFNL_Testudines_1** (NCBI RefSeq: XM_008173201): Chrysemys.
+
+-   **REF_IFNL_Testudines_2** (NCBI RefSeq: XM_025186888): Pelodiscus.
+
+-   **REF_IFNL_Aves** (NCBI RefSeq: NM_001310792): Mallard.
+
+-   **REF_IFNL_Lepidosauria_1** (NCBI RefSeq: XM_026688830): Notechis.
+
+### Amphibians
+
+-   **REF_IFNL_Anura** (NCBI RefSeq: NM_001171763): Xenopus tropicalis.
+
+### Cartilaginous Fish
+
+-   **REF_IFNL_Chondrichthyes** (FASTA: IFNL_Scyliorhinus): Catshark.
+
+Alignments
+----------
+
+Alignments in the IFNL-GLUE project provide a foundational framework for comparative genomic analyses. They include both unconstrained and constrained alignments, constructed and linked hierarchically to reflect taxonomic relationships.
+
+### Unconstrained Alignments
+
+The unconstrained alignments were carefully composed using codon-aware alignment methods and were edited and viewed using Se-Al. No sequences were deleted during this process, preserving the integrity of the dataset.
+
+### Constrained Alignments
+
+Constrained alignments restrict the coordinate space to the reference sequence and are derived from the unconstrained alignments. These alignments are hierarchically organized to reflect taxonomic relationships:
+
+#### Root Alignment
+
+-   **AL_IFNL_ROOT**: Root alignment constrained to the reference sequence **REF_IFNL_Mammal_b_MASTER**.
+
+    -   Includes:
+
+        -   Members from **ncbi-refseqs**.
+
+        -   Members from **fasta-refseqs**.
+
+#### Derived Alignments
+
+From the root alignment, taxonomically specific alignments are extracted:
+
+-   **AL_IFNL_MAMMAL_A**: Derived for sequences linked to **REF_IFNL_Mammal_a**.
+
+    -   Members include sequences with the gene name "IFNL-Mammalia-A".
+
+-   **AL_IFNL_MAMMAL_B**: Derived for sequences linked to **REF_IFNL_Mammal_b_MASTER**.
+
+    -   Members include sequences with the gene name "IFNL-Mammalia-B".
+
+#### Segment Derivation
+
+Constrained alignments were further refined by deriving segments from the unconstrained alignments:
+
+-   **AL_IFNL_ROOT**: Segments derived from **AL_UNC_IFNL_ROOT_MASTER**.
+
+-   **AL_IFNL_MAMMAL_A**: Segments derived from **AL_UNC_IFNLA_mRNA**.
+
+-   **AL_IFNL_MAMMAL_B**: Segments derived from **AL_UNC_IFNLB_mRNA**.
+
 Summary
 -------
 
-These project-specific schema extensions, sequence data, metadata, and feature definitions provide a robust framework for detailed analysis and annotation of interferon lambda gene sequences in the IFNL-GLUE project. The flexibility and organization of these customizations support a wide range of biological and taxonomic insights.
-
-* * * * *
+These project-specific schema extensions, sequence data, metadata, feature definitions, reference sequences, and alignments provide a robust framework for detailed analysis and annotation of interferon lambda gene sequences in the IFNL-GLUE project. The flexibility and organization of these customizations support a wide range of biological and taxonomic insights.
