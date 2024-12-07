@@ -243,7 +243,7 @@ The IFNL-GLUE project includes a comprehensive set of genome feature definitions
 Reference Sequences
 -------------------
 
-The IFNL-GLUE project includes a set of reference sequences that are annotated with feature locations to facilitate comparative analysis. These sequences represent major clades and key taxonomic groups. Below is the list of reference sequences:
+The IFNL-GLUE project includes a set of reference sequences that are annotated with feature locations to facilitate comparative analysis. These sequences represent major IFNL clades, as follows:
 
 ### Mammalia
 
@@ -292,12 +292,6 @@ Constrained alignments restrict the coordinate space to the reference sequence a
 #### Root Alignment
 
 -   **AL_IFNL_ROOT**: Root alignment constrained to the reference sequence **REF_IFNL_Mammal_b_MASTER**.
-
-    -   Includes:
-
-        -   Members from **ncbi-refseqs**.
-
-        -   Members from **fasta-refseqs**.
 
 #### Derived Alignments
 
