@@ -113,25 +113,12 @@ The tabular data files, which link sequences to metadata, are organized into two
 
 -   [ifnl-refseq-side-data.tsv](https://github.com/giffordlabcvr/IFNL-Evolution/blob/master/tabular/refseq-core/ifnl-refseq-side-data.tsv)
 
--   ifnl-refseq-side-data.xlsx
-
 #### refseq-lineage
 
 -   [ifnl-curated-side-data-aves.tsv](https://github.com/giffordlabcvr/IFNL-Evolution/blob/master/tabular/refseq-lineage/ifnl-curated-side-data-aves.tsv)
-
--   ifnl-curated-side-data-aves.xlsx
-
 -   [ifnl-curated-side-data-mammalia-a.tsv](https://github.com/giffordlabcvr/IFNL-Evolution/blob/master/tabular/refseq-lineage/ifnl-curated-side-data-mammalia-a.tsv)
-
--   ifnl-curated-side-data-mammalia-a.xlsx
-
 -   [ifnl-curated-side-data-mammalia-b.tsv](https://github.com/giffordlabcvr/IFNL-Evolution/blob/master/tabular/refseq-lineage/ifnl-curated-side-data-mammalia-b.tsv)
-
--   ifnl-curated-side-data-mammalia-b.xlsx
-
 -   [ifnl-curated-side-data-testudines.tsv](https://github.com/giffordlabcvr/IFNL-Evolution/blob/master/tabular/refseq-lineage/ifnl-curated-side-data-testudines.tsv)
-
--   ifnl-curated-side-data-testudines.xlsx
 
 * * * * *
 
