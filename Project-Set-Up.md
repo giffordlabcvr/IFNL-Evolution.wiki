@@ -1,6 +1,3 @@
-IFNL-GLUE Project: Bespoke Setup
-================================
-
 This document describes the bespoke setup of the IFNL-GLUE project, capturing all project-specific customizations that extend the core GLUE framework for the analysis of interferon lambda (IFNL) gene sequences.
 
 Project-Specific Schema Extensions
