@@ -9,14 +9,11 @@
 5. **[Docker Installation](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Docker-Installation)**
 6. **[Usage](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Usage-Overview)**
 
-## IFNL Core Project
+## IFNL Project
 
-1. **[Database Schema](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Database-Schema-Extensions)**
-2. **[[Project Data]]**
-
-
-## Usage
-
+1. **[[Project Set Up]]**
+2. **[[Phylogeny Build]]**
+3. **[[MSA Analysis]]**
 
 * * * * *
 
