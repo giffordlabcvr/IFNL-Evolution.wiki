@@ -1,5 +1,7 @@
 This document describes the bespoke setup of the IFNL-GLUE project, capturing all project-specific customizations that extend the core GLUE framework for the analysis of interferon lambda (IFNL) gene sequences.
 
+* * * * *
+
 Project-Specific Schema Extensions
 ----------------------------------
 
@@ -57,6 +59,8 @@ The `member_floc_note` table is used to store feature coverage information for s
 
 -   **ref_nt_coverage_pct** (DOUBLE): The percentage of nucleotide coverage for the sequence feature relative to the reference sequence.
 
+* * * * *
+
 Sequence Data
 -------------
 
@@ -87,6 +91,9 @@ The IFNL pseudogene sequences (IFNL-PSI) are not available in GenBank and are pr
 -   **fasta-curated-mammalia-b**: Curated mammalian pseudogene sequences (subset B).
 
 -   **fasta-refseqs**: Reference pseudogene sequences.
+
+* * * * *
+
 
 Sequence-Associated Metadata
 ----------------------------
@@ -125,6 +132,8 @@ The tabular data files, which link sequences to metadata, are organized into two
 -   [ifnl-curated-side-data-testudines.tsv](https://github.com/giffordlabcvr/IFNL-Evolution/blob/master/tabular/refseq-lineage/ifnl-curated-side-data-testudines.tsv)
 
 -   ifnl-curated-side-data-testudines.xlsx
+
+* * * * *
 
 Feature Definitions
 -------------------
@@ -249,6 +258,9 @@ The IFNL-GLUE project includes a comprehensive set of genome feature definitions
 
 -   `INFORMATIONAL`: Marks the feature as informational.
 
+* * * * *
+
+
 Reference Sequences
 -------------------
 
@@ -281,6 +293,9 @@ The IFNL-GLUE project includes a set of reference sequences that are annotated w
 ### Cartilaginous Fish
 
 -   **REF_IFNL_Chondrichthyes** (FASTA: IFNL_Scyliorhinus): Catshark.
+
+* * * * *
+
 
 Alignments
 ----------
@@ -327,7 +342,12 @@ Constrained alignments were further refined by deriving segments from the uncons
 
 -   **AL_IFNL_MAMMAL_B**: Segments derived from **AL_UNC_IFNLB_mRNA**.
 
+* * * * *
+
+
 Summary
 -------
 
 These project-specific schema extensions, sequence data, metadata, feature definitions, reference sequences, and alignments provide a robust framework for detailed analysis and annotation of interferon lambda gene sequences in the IFNL-GLUE project. The flexibility and organization of these customizations support a wide range of biological and taxonomic insights.
+
+* * * * *
