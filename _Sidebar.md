@@ -3,11 +3,10 @@
 ## Overview & Installation
 
 1. **[Home](https://github.com/giffordlabcvr/IFNL-GLUE/wiki)**
-2. **[[Background]]**
-3. **[[Requirements]]**
-4. **[Native Installation](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Native-Installation)**
-5. **[Docker Installation](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Docker-Installation)**
-6. **[Usage](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Usage-Overview)**
+2. **[[Requirements]]**
+3. **[Native Installation](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Native-Installation)**
+4. **[Docker Installation](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Docker-Installation)**
+5. **[Usage](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Usage-Overview)**
 
 ## IFNL Project
 
