@@ -47,6 +47,6 @@ Licensed under the [GNU Affero General Public License v3.0](https://www.gnu.org/
 
 ## Contact
 - Issues and feature requests: [GitHub issue tracker](https://github.com/giffordlabcvr/IFNL-Evolution/issues)  
-- Scientific enquiries: [Your Name, Institution, email]  
+- Scientific enquiries: [Robert J. Gifford, Stellenbosch University]  
 
 * * * * *
