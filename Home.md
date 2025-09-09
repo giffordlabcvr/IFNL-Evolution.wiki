@@ -4,7 +4,8 @@ IFNL-Evolution: A Reproducible Resource for the Evolutionary Genomics of Interfe
 *Curated sequences, alignments, and phylogenies for exploring IFNλ diversity across vertebrates.*
 
 ## Why this resource matters
-Interferon lambda (IFNλ) genes are multi-copy, rapidly evolving, and prone to recombination, making them difficult to align and analyse reproducibly. Misaligned datasets have contributed to controversies in their evolutionary history.  
+Interferon lambda (IFNλ) genes are multi-copy, rapidly evolving, and prone to recombination, making them difficult to align and analyse reproducibly. Misaligned datasets have contributed to controversies in their evolutionary history.
+ 
 **IFNL-Evolution** addresses this challenge by providing a curated, open, and reproducible framework. Using GLUE’s **reference-constrained alignment system**, the resource enforces standardisation across datasets while retaining flexibility for new data. Combined with phylogenetic structure, functional annotations, and a Dockerised environment, IFNL-Evolution enables reproducible evolutionary analyses and collaborative refinement of alignments.
 
 ## Background
