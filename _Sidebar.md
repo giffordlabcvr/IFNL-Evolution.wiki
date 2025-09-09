@@ -6,7 +6,6 @@
 2. **[[Requirements]]**
 3. **[Native Installation](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Native-Installation)**
 4. **[Docker Installation](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Docker-Installation)**
-5. **[Usage](https://github.com/giffordlabcvr/IFNL-GLUE/wiki/Usage-Overview)**
 
 ## IFNL Project
 
