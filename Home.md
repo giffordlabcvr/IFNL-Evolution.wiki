@@ -1,27 +1,51 @@
-IFNL-GLUE User Guide
-====================
+IFNL-Evolution: A Reproducible Resource for the Evolutionary Genomics of Interferon Lambda Genes
+-----------------------------------------------------------------------------------------------
 
-Welcome to the user guide for **IFNL-GLUE**, a sequence-oriented resource developed using the GLUE software framework for the comparative genomic analysis of **Interferon Lambda (IFNL)** genes. This guide provides an overview of the project, its features, and instructions for using IFNL-GLUE to conduct robust comparative genomic analyses.
+*Curated sequences, alignments, and phylogenies for exploring IFNλ diversity across vertebrates.*
 
-* * * * *
+## Why this resource matters
+Interferon lambda (IFNλ) genes are multi-copy, rapidly evolving, and prone to recombination, making them difficult to align and analyse reproducibly. Misaligned datasets have contributed to controversies in their evolutionary history.  
+**IFNL-Evolution** addresses this challenge by providing a curated, open, and reproducible framework. Using GLUE’s **reference-constrained alignment system**, the resource enforces standardisation across datasets while retaining flexibility for new data. Combined with phylogenetic structure, functional annotations, and a Dockerised environment, IFNL-Evolution enables reproducible evolutionary analyses and collaborative refinement of alignments.
 
-Overview
---------
+## Background
+**IFNλ biology**  
+IFNλs (IFNλ1–4) mediate antiviral defence at epithelial surfaces. Their restricted receptor distribution enables localised immunity with limited inflammation. Variation in IFNλs has been linked to infection outcomes and treatment responses, making their diversity of biomedical relevance.
 
-**IFNL-GLUE** is a specialized resource that enables systematic investigation of the **Interferon Lambda (IFNL)** gene family, including IFN-λ1, IFN-λ2, IFN-λ3, and IFN-λ4. These cytokines are key players in mucosal immunity, activating antiviral responses primarily in epithelial cells within the respiratory and gastrointestinal tracts. Their localized activity, mediated by the specific IFN-λ receptor (IFN-λR1), allows effective control of infections at mucosal surfaces without triggering widespread immune activation. Variations in IFNL genes, particularly IFN-λ4, have been linked to differences in disease susceptibility and treatment outcomes, underscoring their importance in host-pathogen interactions.
+**GLUE framework**  
+[GLUE](http://glue-tools.cvr.gla.ac.uk/) is an open toolkit for sequence data management and comparative genomics. GLUE projects integrate sequences, multiple alignments, gene annotations, and metadata within a relational database. **IFNL-Evolution** applies this framework to interferon lambda genes.
 
-By leveraging the **GLUE framework**, IFNL-GLUE organizes genomic data in a relational database, allowing users to explore the diversity, evolution, and functional implications of genetic variation in IFNL genes through systematic comparative analysis.
+## Features
+- **Curated database**: Comprehensive set of IFNλ sequences with metadata.  
+- **Reference-constrained alignments**: Standardised, reproducible comparisons across taxa.  
+- **Phylogenetic framework**: Structured exploration of IFNλ diversity.  
+- **Functional annotations**: Motifs, structural elements, and receptor-binding sites.  
+- **Dockerised reproducibility**: All analyses (phylogenies, glycosylation scanning, entropy measures, selection tests) are reproducible via containerised workflows.  
 
-* * * * *
+## Usage
+With **IFNL-Evolution** you can:
+- Explore IFNλ diversity across vertebrate genomes.  
+- Reproduce alignments and phylogenies underlying published analyses.  
+- Map sequence variation onto protein structures.  
+- Compare results across studies in a standardised framework.  
+- Extend the resource with new sequences or analyses.  
 
-Features
---------
+For installation and usage guides, see the [Requirements](./Requirements), [Docker Installation](./Docker-Installation), and [Usage Overview](./Usage-Overview) pages in this Wiki.
 
-IFNL-GLUE offers a range of features designed to facilitate comparative genomic research:
+## Data sources
+- [NCBI Nucleotide](https://www.ncbi.nlm.nih.gov/nuccore)  
+- [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)  
+- [Protein Data Bank](https://www.rcsb.org)  
 
--   **Comprehensive Database**: A curated collection of IFNL sequences with detailed metadata to support evolutionary and functional analyses.
--   **Pre-built Multiple Sequence Alignments**: Downloadable alignments of IFNL genes to enable customized analyses.
--   **Phylogenetic Structure**: Data organized in a phylogenetic format, helping users explore evolutionary relationships within the IFNL gene family.
--   **Rich Annotations**: Detailed annotations of IFNL reference sequences for investigating conservation, structural contexts, and the functional significance of genetic variation.
+## Contributing
+We welcome contributions from the community! Please see our [Contribution Guidelines](./md/CONTRIBUTING.md).  
+
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](./md/code_of_conduct.md)
+
+## License
+Licensed under the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.en.html).
+
+## Contact
+- Issues and feature requests: [GitHub issue tracker](https://github.com/giffordlabcvr/IFNL-Evolution/issues)  
+- Scientific enquiries: [Your Name, Institution, email]  
 
 * * * * *
