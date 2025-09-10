@@ -49,7 +49,7 @@ Option load-save-path: /opt/gluetools/projects/exampleProject
 GLUE>
 
 ```
-You should see the `ifnl_evolution` project when you list projects:
+You should see the `ifnl` project when you list projects:
 
 ```
 Mode path: /
